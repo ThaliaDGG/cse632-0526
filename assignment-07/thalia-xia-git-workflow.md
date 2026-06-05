@@ -35,6 +35,7 @@ feature/thalia-xia-assignment-07
 ## Git Remote Output
 
 Paste output here.
+7a1f3cb0e7d71d6f4a5e9b3e5e2a0e9f9c1f2345
 # Assignment 07: Git Workflow
 
 ## Student Name
@@ -100,3 +101,4 @@ code to GitHub and create pull requests. The merge conflict exercise showed me h
 conflicts happen when multiple people edit the same file. I learned how to resolve 
 conflicts manually and verify the result before committing. Overall, this assignment 
 improved my confidence using Git and GitHub.
+7a1f3cb0e7d71d6f4a5e9b3e5e2a0e9f9c1f2345
