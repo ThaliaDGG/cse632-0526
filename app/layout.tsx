@@ -9,9 +9,9 @@ const inter = Inter({ subsets: ["latin"], display: "swap" });
 // Prompt: "Update the page title and description for SEO"
 // ============================================================
 export const metadata: Metadata = {
-  title: "Your Name - Your Professional Title | Your Services",
-  description: "Your value proposition in 150-160 characters. What do you do and who do you help?",
-  keywords: ["Keyword 1", "Keyword 2", "Keyword 3", "Keyword 4"],
+  title: "Thalia Xia - Senior Software Engineer | AI Orchestration",
+  description: "Senior software engineer specializing in scalable backend systems and intelligent AI orchestration layers.",
+  keywords: ["Thalia Xia", "Software Engineer", "AI Orchestration", "Python", "AWS"],
 };
 
 export default function RootLayout({
